@@ -1,5 +1,8 @@
 # FlowCV
 
+> [!NOTE]
+> The project has now been migrated to ComfyUI_For_Academic
+
 Visual opencv node package based on comfy ui
 
 > [!NOTE]
